@@ -1,59 +1,120 @@
-<h1 align="center">Gandikota Sai Kowshik 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Full-Stack AI Developer · B.Tech CSE Student</b>
-</p>
+# GANDIKOTA SAI KOWSHIK
 
-<p align="center">
-  <a href="https://github.com/GSaikowshik">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/gandikotasaikowshik">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:saikowshikgandikota@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### Full-Stack AI Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Python+%7C+FastAPI+%7C+React;Exploring+Generative+AI+%26+LLMs" />
-</p>
-
----
-
-### 👨‍💻 About
-
-> B.Tech Computer Science student focused on **Full-Stack Development & AI**.
-> I build practical applications using **Python, FastAPI, React, PostgreSQL and Generative AI**.
-
-### 🛠️ Tech Stack
+**Building intelligent products at the intersection of AI × Web**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,fastapi,streamlit,postgresql,mongodb,supabase" />
+  <a href="https://github.com/GSaikowshik">GitHub</a>
+  &nbsp;•&nbsp;
+  <a href="https://linkedin.com/in/gandikotasaikowshik">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="mailto:saikowshikgandikota@gmail.com">Email</a>
 </p>
 
-**AI:** Generative AI · LLMs · Prompt Engineering · Machine Learning · Deep Learning · YOLOv8
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+%7C+FastAPI+%7C+React+%7C+PostgreSQL;Generative+AI+%7C+LLMs+%7C+Machine+Learning;Turning+ideas+into+working+products." />
+
+</div>
 
 ---
 
-### 🚀 Projects
+## `01` — ABOUT
 
-|    | Project                                                                                  | Stack                       |
-| -- | ---------------------------------------------------------------------------------------- | --------------------------- |
-| 💡 | **[DayZero AI](https://dayzeroai.vercel.app/)** — AI startup idea validation             | React · FastAPI · Supabase  |
-| ♻️ | **[Waste Vision](https://waste-vision.streamlit.app/)** — Real-time waste classification | Python · YOLOv8 · Streamlit |
-| 📄 | **[INSTA REPO](https://insta-repo.streamlit.app/)** — AI resume & portfolio builder      | Python · Streamlit · Gemini |
+```text
+B.Tech Computer Science · 2023 — 2027
+
+I build full-stack applications powered by AI.
+
+Currently focused on:
+→ AI-powered products
+→ LLM applications
+→ Backend engineering
+→ Modern web development
+```
 
 ---
 
-### 📊 GitHub
+## `02` — STACK
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=GSaikowshik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&hide=issues" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GSaikowshik&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://skillicons.dev/icons?i=python,js,react,fastapi,postgresql,mongodb,supabase,streamlit" />
 </p>
 
 <p align="center">
-  <i>Building • Learning • Experimenting with AI 🚀</i>
+  <code>Generative AI</code>
+  <code>LLMs</code>
+  <code>Machine Learning</code>
+  <code>Deep Learning</code>
+  <code>YOLOv8</code>
 </p>
+
+---
+
+## `03` — SELECTED WORK
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 💡 DayZero AI
+
+AI-powered startup idea validation.
+
+**React**
+**FastAPI**
+**Supabase**
+
+<a href="https://dayzeroai.vercel.app/">View →</a>
+
+</td>
+
+<td width="33%" valign="top">
+
+### ♻️ Waste Vision
+
+Real-time waste classification using computer vision.
+
+**Python**
+**YOLOv8**
+**Streamlit**
+
+<a href="https://waste-vision.streamlit.app/">View →</a>
+
+</td>
+
+<td width="33%" valign="top">
+
+### 📄 INSTA REPO
+
+AI-powered resume & portfolio builder.
+
+**Python**
+**Streamlit**
+**Gemini API**
+
+<a href="https://insta-repo.streamlit.app/">View →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04` — GITHUB
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=GSaikowshik&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&hide=issues,contribs" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GSaikowshik&layout=compact&theme=transparent&hide_border=true" height="160"/>
+</p>
+
+---
+
+<div align="center">
+
+### `BUILD → SHIP → LEARN → REPEAT`
+
+<img src="https://komarev.com/ghpvc/?username=GSaikowshik&style=flat-square&label=PROFILE+VIEWS" />
+
+</div>

@@ -1,118 +1,215 @@
-<h1 align="center">Hi, I'm Gandikota Sai Kowshik 👋</h1>
-
-<h3 align="center">Full-Stack AI Developer | Computer Science Student</h3>
+<h1 align="center">Hey there! 👋 I'm Sai Kowshik</h1>
 
 <p align="center">
-Building intelligent web applications with AI, Python, FastAPI and React.
+  <strong>Full-Stack AI Developer · B.Tech CSE Student · Builder</strong>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+AI+Developer;Computer+Science+Student;Python+%7C+FastAPI+%7C+React;Building+AI-Powered+Applications" />
-</p>
-
-> Driven Computer Science student (B.Tech 2023-2027) operating at the intersection of web development and AI. I actively employ AI-augmented engineering practices—directing LLMs to accelerate development—turning innovative ideas into scalable, user-centric functional realities.
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="mailto:saikowshikgandikota@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Gmail" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/gandikotasaikowshik">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/GSaikowshik">
-    <img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub" />
+    <img src="https://img.shields.io/github/followers/GSaikowshik?label=Followers&style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/gandikotasaikowshik">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:saikowshikgandikota@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
----
-
-# 🛠️ Tech Stack & Skills
-
-### 💻 Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications;Full-Stack+Web+Developer;Python+%7C+FastAPI+%7C+React;Exploring+Generative+AI+%26+LLMs" alt="Typing SVG" />
 </p>
 
-### ⚙️ Frameworks & Libraries
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react" height="48" alt="React" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" width="48" alt="Streamlit" align="top" />
+---
+
+## 🚀 About Me
+
+```python
+class SaiKowshik:
+
+    role = "Full-Stack AI Developer"
+    education = "B.Tech Computer Science | 2023-2027"
+
+    interests = [
+        "Artificial Intelligence",
+        "Generative AI",
+        "LLMs",
+        "Backend Development",
+        "Full-Stack Development"
+    ]
+
+    currently_building = "AI-powered web applications"
+
+    mindset = "Build → Learn → Improve → Repeat 🚀"
+```
+
+I love transforming ideas into **real, usable products** by combining modern web development with AI.
+
+My current focus is on building applications with **Python, FastAPI, React, PostgreSQL and Generative AI**.
+
+---
+
+## 🧠 What I Work With
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" height="50" />
 </p>
 
-### 💾 Databases & Cloud Services
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=supabase" height="48" alt="Supabase" />
+### Frontend & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,fastapi,streamlit" height="50" />
 </p>
 
-### 🧠 AI & Machine Learning
-- Generative AI
-- LLMs
-- YOLOv8
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,supabase" height="50" />
+</p>
+
+### AI / ML
+
+<p>
+
+`Generative AI` · `LLMs` · `Prompt Engineering` · `Machine Learning` · `Deep Learning` · `YOLOv8`
+
+</p>
 
 ---
 
-# 🚀 Featured Projects
+# ⚡ Featured Projects
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **💡 DayZero AI** | A startup idea validation platform featuring AI-driven market analysis to help founders pivot quickly. | React, FastAPI, Supabase | [Live Demo](https://dayzeroai.vercel.app/) |
-| **♻️ Waste Vision** | An AI system for waste classification using YOLOv8 and Deep Learning for real-time inference. | Python, YOLOv8, Streamlit | [Live Demo](https://waste-vision.streamlit.app/) |
-| **📄 INSTA REPO** | An AI-powered builder for instant resumes and portfolios. | Python, Streamlit, Gemini API | [Live Demo](https://insta-repo.streamlit.app/) |
+<table>
+<tr>
+<td width="50%">
+
+### 💡 DayZero AI
+
+AI-powered startup idea validation platform designed to help founders evaluate ideas through market analysis and actionable insights.
+
+**Stack:**
+React · FastAPI · Supabase
+
+<a href="https://dayzeroai.vercel.app/">🔗 Live Demo</a>
+
+</td>
+
+<td width="50%">
+
+### ♻️ Waste Vision
+
+Computer vision application that uses YOLOv8 and deep learning for real-time waste classification.
+
+**Stack:**
+Python · YOLOv8 · Streamlit
+
+<a href="https://waste-vision.streamlit.app/">🔗 Live Demo</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📄 INSTA REPO
+
+AI-powered platform for generating professional resumes, portfolios and related career content.
+
+**Stack:**
+Python · Streamlit · Gemini API
+
+<a href="https://insta-repo.streamlit.app/">🔗 Live Demo</a>
+
+</td>
+
+<td width="50%">
+
+### 🚧 More Projects
+
+I'm continuously building and experimenting with new ideas around:
+
+**AI · Web Development · Automation · LLM Applications**
+
+⭐ Check my repositories for upcoming projects.
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 💼 Experience, Leadership & Hackathons
+# 🎯 Current Focus
 
-### 🏢 Professional Experience
-- 🚀 **AI Web Developer Intern** — InAmigos Foundation *(Jun 2026)*
-- ☁️ **AWS GEN AI Intern** — AWS Academy & Edunet Foundation *(Jun 2026)*
-- 🌱 **Green Skills and AI Intern** — Shell & Edunet Foundation *(Oct - Nov 2025)*
-- 🌐 **AI & Cloud Intern** — IBM Skillsbuild & Edunet Foundation *(Sep - Oct 2025)*
-- 🧠 **AI-ML Intern** — Google & EduSkills Academy *(Jul - Sep 2025)*
-- 💻 **Web Development Intern** — EduSkills Academy *(Jan - Mar 2025)*
-
-### 📣 Leadership & Ambassadorship
-- 🎓 **Campus Ambassador** — Unstop *(Sep 2025 - Present)*
-- 📈 **Student Ambassador** — LetsUpgrade *(Aug - Sep 2025)*
-
-### 🏆 Hackathons & Contests
-- 💧 **Smart India Hackathon 2025** — Developed **JALSURKASH**, an AI/Web tracking application to report and track water-borne disease symptoms.
-- 🛡️ **Adobe India Hackathon** — Successfully cleared the competitive initial MCQ and coding rounds.
-- 💻 **Shaastra Programming Contest 2025** — Recognized for active participation and algorithmic problem-solving.
+```text
+🤖 Generative AI
+🧠 Large Language Models
+⚙️ FastAPI & Backend Engineering
+⚛️ React & Full-Stack Development
+🐘 PostgreSQL & Database Design
+🚀 AI Product Development
+```
 
 ---
 
-# 📜 Certifications
+# 📊 GitHub Statistics
 
-- 🏅 [Machine Learning Foundations — AWS Academy](https://www.credly.com/badges/2dc671d0-0cd1-4809-8c7c-b6a2b3eff12a/public_url#)
-- 🏅 [Generative AI Foundations — AWS Academy](https://www.credly.com/badges/a7b59eeb-ae44-4730-8d86-7319399f45dd/public_url#)
-- 🏅 [Machine Learning for NLP — AWS Academy](https://www.credly.com/badges/64189e5c-0f33-4692-842f-86186a886e32/public_url#)
-- 🏅 [Fundamentals of Deep Learning — NVIDIA](https://learn.nvidia.com/certificates?id=32UugyC1RWmpWbFuwQItTA#)
-- 🏅 [Generative AI in Action — IBM](https://www.credly.com/badges/977c66a7-9b2f-4a9b-a0de-7383b322a0cc/public_url)
-- 🏅 [AI Fundamentals — IBM](https://www.credly.com/badges/f47f0d95-bd22-49a5-9074-38845e2b9e26/public_url)
-- 🏅 [Python for Beginners — Microsoft](https://learn.microsoft.com/api/achievements/share/en-us/GANDIKOTASAIKOWSHIK/VD6FVA6M?sharingId=A25E27422C264A78)
-- 🏅 [Web Developments Fundamentals — IBM](https://www.credly.com/badges/108d2033-ef5c-4e74-bbba-ecc34feab92f/public_url)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=GSaikowshik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GSaikowshik&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=GSaikowshik&theme=tokyonight&hide_border=true"
+    height="180"
+  />
+</p>
 
 ---
 
-# 📊 GitHub Analytics
+# 📈 Contribution Activity
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=GSaikowshik&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" height="195" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GSaikowshik&layout=compact&theme=tokyonight&hide_border=true" alt="GitHub Top Languages" height="195" /></p>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=GSaikowshik&theme=tokyo-night&hide_border=true"
+    width="95%"
+  />
+</p>
+
+---
+
+# 🌐 Let's Connect
+
+<p align="center">
+
+<a href="https://github.com/GSaikowshik">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/gandikotasaikowshik">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:saikowshikgandikota@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</p>
 
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
+
+### 💻 Code. 🤖 Build with AI. 🚀 Ship.
+
+<img src="https://komarev.com/ghpvc/?username=GSaikowshik&style=for-the-badge&color=38BDF8" alt="Profile Views" />
+
 </p>

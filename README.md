@@ -105,13 +105,3 @@ Market trend tool for startup founders: trend scoring and niche discovery. Built
 Also built: [Waste Vision](https://waste-vision.streamlit.app/), real-time waste classification with YOLOv8 and Streamlit.
 
 ---
-
-## 📊 GITHUB
-
-<p align="center">
-  <img
-  src="https://github-readme-stats.vercel.app/api?username=GSaikowshik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&cache_seconds=1800"
-  width="60%"
-  alt="GitHub stats"
-  />
-</p>
